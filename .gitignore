@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+*.h5
+*.hdf5
+*.zip
+data/
+model/
+.ipynb_checkpoints/
+*.jpg
+*.png
+*.mp4
